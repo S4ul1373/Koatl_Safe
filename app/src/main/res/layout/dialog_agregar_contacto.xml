@@ -1,57 +1,98 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
-    android:layout_height="wrap_content"
-    android:orientation="vertical"
-    android:padding="24dp"
-    android:background="@color/white">
+    android:layout_height="wrap_content">
 
-    <TextView
+    <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Nuevo Contacto"
-        android:textSize="18sp"
-        android:textStyle="bold"
-        android:textColor="@color/blue_tech_primary"
-        android:layout_marginBottom="16dp"/>
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:background="@color/app_background">
 
-    <TextView
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="Nombre del contacto"
-        android:textSize="13sp"
-        android:textColor="@color/blue_tech_secondary"
-        android:textStyle="bold"
-        android:layout_marginBottom="4dp"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Agregar Persona de Confianza"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="@color/primary_blue"
+            android:layout_marginBottom="24dp"/>
 
-    <EditText
-        android:id="@+id/etNombreContacto"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:hint="Ej: Juan Pérez"
-        android:textColor="#212121"
-        android:textColorHint="#9E9E9E"
-        android:inputType="textPersonName"
-        android:layout_marginBottom="16dp"
-        android:backgroundTint="@color/blue_tech_accent"/>
+        <!-- Nombre -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Su nombre:"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="@color/text_dark"
+            android:layout_marginBottom="8dp"/>
 
-    <TextView
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="Número de teléfono"
-        android:textSize="13sp"
-        android:textColor="@color/blue_tech_secondary"
-        android:textStyle="bold"
-        android:layout_marginBottom="4dp"/>
+        <EditText
+            android:id="@+id/etNombreContacto"
+            android:layout_width="match_parent"
+            android:layout_height="75dp"
+            android:hint="Ej: Juan Pérez"
+            android:textColor="@color/text_dark"
+            android:textStyle="bold"
+            android:textColorHint="@color/text_hint"
+            android:inputType="textPersonName"
+            android:layout_marginBottom="24dp"
+            android:padding="16dp"
+            android:textSize="22sp"
+            android:background="@drawable/edit_text_border"
+            android:importantForAutofill="no"/>
 
-    <EditText
-        android:id="@+id/etTelefonoContacto"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:hint="Ej: 5512345678"
-        android:textColor="#212121"
-        android:textColorHint="#9E9E9E"
-        android:inputType="phone"
-        android:backgroundTint="@color/blue_tech_accent"/>
+        <!-- Parentesco -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="¿Quién es para usted?"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="@color/text_dark"
+            android:layout_marginBottom="8dp"/>
 
-</LinearLayout>
+        <EditText
+            android:id="@+id/etParentescoContacto"
+            android:layout_width="match_parent"
+            android:layout_height="75dp"
+            android:hint="Ej: Hija, Hijo, Vecino"
+            android:textColor="@color/text_dark"
+            android:textStyle="bold"
+            android:textColorHint="@color/text_hint"
+            android:inputType="text"
+            android:layout_marginBottom="24dp"
+            android:padding="16dp"
+            android:textSize="22sp"
+            android:background="@drawable/edit_text_border"
+            android:importantForAutofill="no"/>
+
+        <!-- Teléfono -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Su número de teléfono:"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="@color/text_dark"
+            android:layout_marginBottom="8dp"/>
+
+        <EditText
+            android:id="@+id/etTelefonoContacto"
+            android:layout_width="match_parent"
+            android:layout_height="75dp"
+            android:hint="Ej: 5512345678"
+            android:textColor="@color/text_dark"
+            android:textStyle="bold"
+            android:textColorHint="@color/text_hint"
+            android:inputType="phone"
+            android:layout_marginBottom="16dp"
+            android:padding="16dp"
+            android:textSize="22sp"
+            android:background="@drawable/edit_text_border"
+            android:importantForAutofill="no"/>
+
+    </LinearLayout>
+</ScrollView>

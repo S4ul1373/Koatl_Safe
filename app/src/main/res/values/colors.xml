@@ -3,12 +3,21 @@
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
 
-    <!-- Paleta de Azules Tecnológicos (Dark Theme) -->
-    <color name="blue_tech_primary">#1B3A5C</color>
-    <color name="blue_tech_primary_variant">#102A44</color>
-    <color name="blue_tech_secondary">#3A7CA5</color>
-    <color name="blue_tech_accent">#4A90E2</color>
-    <color name="blue_tech_background">#050B14</color>
-    <color name="blue_tech_dark_background">#050B14</color>
-    <color name="blue_tech_card">#111D2D</color>
+    <!-- Paleta para Adultos Mayores (Accesibilidad y Confianza) -->
+    <color name="app_background">#FAFAF7</color> <!-- Crema muy claro, menos agresivo que el blanco puro -->
+    <color name="primary_blue">#1B4F91</color>  <!-- Azul más profundo para mejor contraste -->
+    <color name="success_green">#2E7D32</color> <!-- Verde bosque para mejor legibilidad -->
+    <color name="error_red">#C62828</color>    <!-- Rojo claro pero con buen contraste -->
+    <color name="text_dark">#1A1A1A</color>    <!-- Casi negro para máximo contraste -->
+    <color name="text_medium">#424242</color>
+    <color name="border_color">#9E9E9E</color>  <!-- Gris más oscuro para bordes más visibles -->
+
+    <color name="red_emergency">#D32F2F</color>
+    <color name="red_bright">#F44336</color>
+
+    <!-- Mapeo para retrocompatibilidad si fuera necesario -->
+    <color name="light_blue_button">#1B4F91</color>
+    <color name="text_primary">#1A1A1A</color>
+    <color name="text_secondary">#424242</color>
+    <color name="text_hint">#757575</color>
 </resources>

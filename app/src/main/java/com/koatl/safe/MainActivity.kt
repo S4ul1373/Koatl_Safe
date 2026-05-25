@@ -211,7 +211,7 @@ class MainActivity : AppCompatActivity() {
 
         tvPerfilNombre.text = nombre
         val datos = StringBuilder()
-        datos.append("$edad anos  |  Sangre: $sangre")
+        datos.append("$edad años  |  Sangre: $sangre")
         if (alergias.isNotEmpty()) datos.append("\nAlergias: $alergias")
         tvPerfilDatos.text = datos.toString()
     }

@@ -25,11 +25,16 @@ class ProfileActivity : AppCompatActivity() {
             "A+", "A-", "B+", "B-", "AB+", "AB-", "O+", "O-", "No se / Otro"
         )
         val spinner = findViewById<Spinner>(R.id.spinnerSangre)
-        spinner.adapter = ArrayAdapter(
+        
+        // Usamos un layout personalizado para que el texto sea negro y grande
+        val adapter = ArrayAdapter(
             this,
-            android.R.layout.simple_spinner_dropdown_item,
+            R.layout.spinner_item,
             tiposSangre
         )
+        // También usamos un layout personalizado para la lista desplegable
+        adapter.setDropDownViewResource(R.layout.spinner_dropdown_item)
+        spinner.adapter = adapter
 
         val prefs = getSharedPreferences(PREFS_NAME, MODE_PRIVATE)
         if (prefs.getBoolean(KEY_PERFIL_COMPLETO, false)) {
